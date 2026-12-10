@@ -1,2 +1,3 @@
-Repository: https://github.com/kmccartha/cse134hw5
-Website: https://inspiring-lokum-bf6a2e.netlify.app/
+https://github.com/kmccartha/cse134hw5
+https://inspiring-lokum-bf6a2e.netlify.app/
+https://inspiring-lokum-bf6a2e.netlify.app/
